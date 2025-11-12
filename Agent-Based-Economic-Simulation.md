@@ -2,15 +2,27 @@
 
 ## Abstract
 
-This paper presents a novel agent-based modeling framework designed to investigate how complex economic systems, social structures, and inter-group dynamics emerge from fundamental biological imperatives. Building upon established agent-based models like Sugarscape and Schelling's segregation model, we extend prior work by explicitly modeling the progression from individual homeostasis through tribal formation to market economies. Our framework uniquely integrates homeostatic agent architecture with moral circle dynamics to explore questions of cooperation, inequality, and social organization that previous models have not comprehensively addressed. By grounding agent behavior in Maslow's hierarchy of needs and allowing decision-making strategies to emerge through reinforcement learning, we create a "researcher interface" for systematically testing hypotheses about social and economic emergence.
+Why do societies fracture into competing tribes even when cooperation would benefit everyone? What causes some communities to distribute wealth equally while others tolerate extreme inequality? When do informal social norms require formal governance structures?
+
+Traditional economic models struggle with these questions because they begin with assumptions about rationality and market structures. We take a different approach: starting with hungry agents in an empty landscape, we watch societies build themselves from the ground up.
+
+This paper presents an agent-based modeling framework that simulates the complete arc from individual survival to complex economies. Agents begin with only biological needs—hunger, thirst, temperature regulation—and no knowledge of cooperation, trade, or social organization. Through interaction with their environment and each other, they must discover these mechanisms or perish.
+
+Our key innovation is the explicit modeling of moral circles: agents naturally form graduated relationships from kin to tribe to stranger, sharing resources differentially based on social distance. This allows us to investigate whether tribalism and in-group bias emerge inevitably from resource competition, or require additional cultural mechanisms.
+
+Building on established models like Sugarscape and Schelling's segregation work, we extend prior research by integrating homeostatic needs, reinforcement learning, and social relationship dynamics into a unified progression. The result is a "research sandbox" where scientists can test hypotheses about cooperation, inequality, and institutional emergence by observing what naturally develops from minimal starting conditions.
 
 ## 1. Introduction
 
 ### 1.1 Motivation
 
-Understanding how societies develop economic structures, respond to policy and environmental changes, and reach equilibrium states remains a fundamental challenge in economics and social sciences. Traditional economic models often assume rational actors with perfect information, yet real-world markets exhibit complex emergent behaviors that resist such simplification.
+Intuition tells us much about how societies function. We understand that scarcity breeds competition, that families cooperate more than strangers, that inequality often persists despite collective efforts to address it. But intuition alone cannot predict *when* these patterns emerge, *how strongly* they manifest, or *what mechanisms* drive them.
 
-Agent-based modeling offers an alternative approach: by simulating individual actors with bounded rationality and basic needs, we can observe how macro-level patterns emerge from micro-level interactions. While foundational models like Sugarscape have demonstrated wealth inequality emergence and market formation, significant gaps remain in understanding the mechanisms of tribal formation, moral circle dynamics, and the transition from cooperation to governance structures.
+For simpler questions, agent-based experiments have provided remarkable insights. Sugarscape demonstrated that wealth inequality naturally emerges from minor differences in individual capabilities—no greed or exploitation required. Schelling's segregation model showed that even mild preferences for similar neighbors produce highly segregated communities, revealing that macro-level patterns need not reflect individual intentions.
+
+Yet significant questions remain unanswered. We lack systematic understanding of how tribal identities form from initially homogeneous populations. We cannot predict when communities will redistribute wealth versus tolerate inequality. The conditions that trigger transitions from informal cooperation to formal governance structures remain unclear. Most critically, we do not know whether in-group favoritism and out-group hostility emerge inevitably from resource competition, or whether they require cultural transmission to take hold.
+
+This paper extends agent-based research by building a unified framework that progresses from individual survival through tribal formation to market complexity. By explicitly modeling moral circles—the graduated relationships from kin to stranger—we can observe which social patterns emerge naturally from basic mechanisms versus which require additional cultural scaffolding.
 
 ### 1.2 Core Innovation
 
