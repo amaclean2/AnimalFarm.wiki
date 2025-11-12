@@ -450,7 +450,7 @@ These are deliberately left vague because they depend heavily on findings from I
 
 4. Relationship strength decay is logarithmic with social distance
 
-## 7. Future Extensions
+## 6. Future Extensions
 
 **Cultural Transmission:** How do relationship norms spread beyond direct interaction?
 
@@ -464,9 +464,9 @@ These are deliberately left vague because they depend heavily on findings from I
 
 ---
 
-## 8. Technical Architecture
+## 7. Technical Architecture
 
-### 8.1 Computational Approach
+### 7.1 Computational Approach
 
 **Simulation Core (Python):**
 - NumPy arrays for agent state (efficient vectorized operations)
@@ -495,7 +495,7 @@ These are deliberately left vague because they depend heavily on findings from I
 - Statistical dashboards (relationship networks, tribal boundaries, trade flows)
 - Experiment comparison tools (A/B test different relationship mechanics)
 
-### 8.2 Visualization Priorities
+### 7.2 Visualization Priorities
 
 **MVP (2D):**
 - Agents as colored dots (color = tribal affiliation)
@@ -513,7 +513,7 @@ These are deliberately left vague because they depend heavily on findings from I
 - Terrain elevation affecting resource distribution
 - Animated trade caravans between settlements
 
-### 8.3 Data Collection
+### 7.3 Data Collection
 
 Every simulation run produces:
 
@@ -545,9 +545,9 @@ Exportable as CSV, JSON, or database dumps for external analysis (network analys
 
 ---
 
-## 9. Expected Contributions to Field
+## 8. Expected Contributions to Field
 
-### 9.1 Theoretical Insights
+### 8.1 Theoretical Insights
 
 **Relationship Formation:**
 - Identify minimum conditions for cooperation between strangers
@@ -564,7 +564,7 @@ Exportable as CSV, JSON, or database dumps for external analysis (network analys
 - Test whether tribes form from kinship or proximity
 - Measure internal equality vs. external competition tradeoffs
 
-### 9.2 Methodological Contributions
+### 8.2 Methodological Contributions
 
 **Hybrid Intelligence Architecture:**
 - Demonstrate viability of rule-based + RL for relationship modeling
@@ -581,7 +581,7 @@ Exportable as CSV, JSON, or database dumps for external analysis (network analys
 - Rapid parameter exploration for social dynamics
 - Comparison tools for competing theories
 
-### 9.3 Practical Applications
+### 8.3 Practical Applications
 
 **Social Policy Testing:**
 - What relationship structures promote cooperation vs. competition?
@@ -600,9 +600,9 @@ Exportable as CSV, JSON, or database dumps for external analysis (network analys
 
 ---
 
-## 10. Limitations and Future Directions
+## 9. Limitations and Future Directions
 
-### 10.1 Current Limitations
+### 9.1 Current Limitations
 
 **Cognitive Simplification:**
 - Agents lack language and complex communication
@@ -619,7 +619,7 @@ Exportable as CSV, JSON, or database dumps for external analysis (network analys
 - Simplified ecology (no predators, disease, or complex food webs)
 - Basic resource types (food, water, materials—not diverse ecosystems)
 
-### 10.2 Future Extensions
+### 9.2 Future Extensions
 
 **Advanced Relationship Modeling:**
 - Multi-dimensional relationships (trust, affection, respect, obligation)
@@ -643,7 +643,7 @@ Exportable as CSV, JSON, or database dumps for external analysis (network analys
 
 ---
 
-## 11. Conclusion
+## 10. Conclusion
 
 This framework addresses a fundamental gap in agent-based modeling: understanding how economic relationships emerge, persist, and evolve from individual survival through tribal formation to market complexity.
 
